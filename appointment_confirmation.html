@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment Confirmation</title>
+  <style>
+    body {
+      background-color: #fff9e6;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: #F6C102;
+      overflow: hidden;
+      text-align: right;
+      padding: 6px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      height: 40px;
+      transition: background-color 0.3s ease-in-out, padding 0.3s ease-in-out;
+    }
+
+    nav a {
+      display: inline-block;
+      color: #fff;
+      text-align: center;
+      padding: 4px 8px;
+      text-decoration: none;
+      margin-right: 4px;
+      transition: transform 0.2s ease-in-out, border 0.2s ease-in-out, border-radius 0.2s ease-in-out;
+      border: 2px solid transparent;
+      border-radius: 8px;
+    }
+
+    nav a.logo {
+      float: left;
+      margin-right: auto;
+    }
+
+    nav a.about,
+    nav a.contact {
+      margin-left: auto;
+    }
+
+    nav a:hover {
+      background-color:;
+      transform: scale(1.1);
+      border: 2px solid #000;
+      border-radius: 8px;
+    }
+
+    .logo img {
+      height: 35px;
+      border-radius: 8px;
+    }
+
+    .content {
+      padding: 20px;
+      text-align: center;
+      margin: 0;
+      margin-top: 50px;
+    }
+
+    .confirmation-box {
+      max-width: 400px;
+      margin: auto;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .confirmation-box h2 {
+      margin-bottom: 20px;
+    }
+
+    .confirmation-details {
+      text-align: left;
+      margin-bottom: 15px;
+    }
+
+    .confirmation-details strong {
+      font-weight: bold;
+    }
+
+    .confirmation-box a {
+      display: block;
+      margin-top: 10px;
+      color: #3498db;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">
+      <img src="i1.png" alt="Logo">
+    </a>
+    
+    <a href="about.html" class="about">About</a>
+  </nav>
+
+  <div class="content">
+    <div class="confirmation-box">
+      <h2>Appointment Confirmed</h2>
+      <div class="confirmation-details">
+        <p><strong>Name:</strong> Mirza</p>
+        <p><strong>Email:</strong>itsbaigmirza@gmail.com</p>
+        <p><strong>Phone:</strong>9063623811</p>
+        <p><strong>Appointment Date:</strong> December 22, 2023</p>
+        <p><strong>Selected Doctor:</strong> Dr.Affan</p>
+        <p><strong>Issues:</strong>Back pain</p>
+      </div>
+      <a href="index.html">Back to Home</a>
+    </div>
+  </div>
+
+</body>
+</html>

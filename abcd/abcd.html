@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ONLINE Bank</title>
+    <script>
+        function checkRegistration() {
+            var name1 = document.forms["registration"]["fname"];
+            var name2 = document.forms["registration"]["sname"];
+            var email = document.forms["registration"]["email"];
+            var phone = document.forms["registration"]["phone"];
+            var branch = document.forms["registration"]["branch"];
+            var password1 = document.forms["registration"]["pwd1"];
+            var password2 = document.forms["registration"]["pwd2"];
+            var address = document.forms["registration"]["address"];
+            var gender = document.forms["registration"]["gender"];
+            var agree = document.forms["registration"]["agree"];
+
+            if (name1.value=="") {
+                window.alert("Please enter your first name");
+                name1.focus();
+                return false;
+            }
+            if (name2.value=="") {
+                window.alert("Please enter your second name");
+                name2.focus();
+                return false;
+            }
+            if (password1.value=="") {
+                window.alert("Please enter your password");
+                password1.focus();
+                return false;
+            }
+            if (password2.value=="") {
+                window.alert("Please enter your password");
+                password2.focus();
+                return false;
+            }
+            if (password1.value!=password2.value) {
+                window.alert("Both passwords should match");
+                password2.focus();
+                return false;
+            }
+            if (email.value=="") {
+                window.alert("Please enter your email");
+                email.focus();
+                return false;
+            }
+            if (email.value.indexOf("@", 0)<0) {
+                window.alert("Please enter a valid email");
+                email.focus();
+                return false;
+            }
+            if (email.value.indexOf(".", 0)<0) {
+                window.alert("Please enter a valid email");
+                email.focus();
+                return false;
+            }
+            if (phone.value=="") {
+                window.alert("Please enter your phone number");
+                phone.focus();
+                return false;
+            }
+            if (gender[0].checked==false && gender[1].checked==false) {
+                window.alert("Please select your gender");
+                return false;
+            }
+            if (branch.value=="default") {
+                window.alert("Please select your branch");
+                branch.focus();
+                return false;
+            }
+            if (address.value=="") {
+                window.alert("Please enter your address");
+                address.focus();
+                return false;
+            }
+            if (agree[0].checked==false && agree[1].checked==false) {
+                window.alert("Please agree to the terms and conditions");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</head>
+<body bgcolor="yellow">
+    <center>
+        <h1><font color="purple" size="50">Welcome to Registration Page</font></h1>
+        <form action="login.html" name="registration" onsubmit="return checkRegistration()">
+            <fieldset>
+                <legend>Enter your details</legend>
+                Enter your first name:<input type="text" name="fname"><br/><br/>
+                Enter your second name:<input type="text" name="sname"><br/><br/>
+                Enter your password:<input type="password" name="pwd1"><br/><br/>
+                Enter your password again:<input type="password" name="pwd2"><br/><br/>
+                Select your gender:<br/>
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Female
+                <input type="radio" name="gender">Others<br/><br/>
+                Choose your Country:
+                <select name="country">
+                    <option value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="Japan">Japan</option>
+                    <option value="UAE">UAE</option>
+                </select><br/><br/>
+                Enter your contact details:<br/><br/>
+                <textarea rows="5" cols="30" name="address"></textarea><br/><br/>
+                Terms and Conditions:
+                <input type="checkbox" name="agree"> I agree
+                <input type="checkbox" name="agree"> Not Agree<br/>
+                <input type="reset" name="Reset">
+                <input type="submit" name="Submit">
+            </fieldset>
+        </form>
+    </center>
+</body>
+</html>
